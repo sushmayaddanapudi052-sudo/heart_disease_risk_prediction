@@ -8,8 +8,8 @@ A machine learning project that predicts whether a person is at high or low risk
 - Random Forest (final model)
 
 ## Dataset
-Heart disease risk dataset (`heart_disease_risk_dataset_earlymed.csv`), downloaded from Kaggle.
-Source: ADD LINK HERE
+Source: [Kaggle - Heart Disease Risk Prediction Dataset]
+
 
 ## Steps
 1. Removed duplicate rows
@@ -32,8 +32,6 @@ Recall is important here because missing a sick patient is worse than a false al
 
 ## Web App
 The Gradio app lets you enter patient details and shows High Risk or Low Risk.
-
-![App screenshot](screenshot.png)
 
 ## How to Run
 1. Open `heart_disease_risk_prediction.ipynb` in Google Colab
